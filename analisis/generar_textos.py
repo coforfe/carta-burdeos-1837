@@ -11,11 +11,9 @@ def cel(x): return f"**{x}**" if x in vis else x
 filas = [[str(75+i) for i in range(25)], [str(101+i) for i in range(25)], [str(551+i) for i in range(25)], [A[(i+5) % 25] for i in range(25)]]
 n = sum(x in vis for f in filas for x in f)
 def clave(es):
-    nom = ["Primera serie", "Segunda serie", "Tercera serie", "Letra corrida"] if es else ["First run", "Second run", "Third run", "Shifted letter"]
-    o = []
-    for a, b in ((0, 13), (13, 25)):
-        o += [f"| {'Letra' if es else 'Letter'} | " + " | ".join(A[a:b]) + " |", "|:---|" + ":---:|"*(b-a)]
-        o += [f"| {q} | " + " | ".join(cel(x) for x in f[a:b]) + " |" for q, f in zip(nom, filas)] + [""]
+    c = ["Letra", "1.ª", "2.ª", "3.ª", "4.ª"] if es else ["Letter", "1st", "2nd", "3rd", "4th"]
+    def med(i): return [f"**{A[i]}**"]+[cel(f[i]) for f in filas] if i < 25 else [""]*5
+    o = ["| "+" | ".join(c+[""]+c)+" |", "|"+":---:|"*11]+["| "+" | ".join(med(i)+[""]+med(i+13))+" |" for i in range(13)]+[""]
     o.append(f"*En negrita, las {n} casillas de 100 que se han visto en las dos cartas. Las demás salen de la regla.*" if es else f"*In bold, the {n} boxes out of 100 seen in the two letters. The rest come from the rule.*")
     return "\n".join(o)
 P = [l.split("\t") for l in (R/"transcripcion/lectura_pasajes.tsv").read_text(encoding="utf8").splitlines()[1:]]
