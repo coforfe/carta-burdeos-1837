@@ -74,7 +74,7 @@ Spelling and punctuation are modern. `[ ]` is a word or letter supplied from the
 | et de mettre à exécution un plan de jonction qui non seulement garantit des intérêts matériels de [la] famille royale, mais conserve aux augustes filles [de] la Reine Christine un rang qui plus tard fixera l'avenir de la manière la plus honorable. | and to carry out a plan of union which not only guarantees material interests of [the] royal family, but keeps for the august daughters [of] Queen Christina a rank which will later settle the future in the most honourable manner. | y que ponga en ejecución un plan de unión que no solo garantiza intereses materiales de [la] familia real, sino que conserva a las augustas hijas [de] la Reina Cristina un rango que más tarde fijará el porvenir de la manera más honrosa. |
 | [18] espère que [183] écoutera sa voix et [ses] conseils, qui proviennent de la vive tendresse | [18] hopes that [183] will listen to his voice and [his] counsels, which come from the lively tenderness | [18] espera que [183] escuchará su voz y [sus] consejos, que proceden de la viva ternura |
 | qu'[…]poussant pas [les] démarches fraternelles que sa sincère amitié lui a fait entreprendre, el[le]s […] auront pour résulta[t …] stable | that […] not rejecting [the] brotherly steps which his sincere friendship has made him undertake, they […] will have as their result […] stable | que […] no rechazando [las] gestiones fraternales que su sincera amistad le ha hecho emprender, […] tendrán por resultado […] estable |
-| et [q]ui donnera aux yeux de l'Europe [le] glorieux mérite d'avoir mis [f]in au fléau dévastateur qui désole [53]. | and which will give, in the eyes of Europe, [the] glorious merit of having put an [e]nd to the devastating scourge that lays waste [53]. | y que dará a los ojos de Europa [el] glorioso mérito de haber puesto [f]in al azote devastador que asola [53]. |
+| et [q]ui donnera aux yeux de l'Europe [le] [g]lorieux mérite d'avoir mis [f]in au fléau dévastateur qui désole [53]. | and which will give, in the eyes of Europe, [the] [g]lorious merit of having put an [e]nd to the devastating scourge that lays waste [53]. | y que dará a los ojos de Europa [el] [g]lorioso mérito de haber puesto [f]in al azote devastador que asola [53]. |
 | La Reine Christine jugera sans doute dans sa sagesse [d]e l'opportunité de donner connaissance à S. A. R. l'infant don Francisco de Paule des dispositions qui concernent son auguste famille. | Queen Christina will no doubt judge in her wisdom whether it is timely to inform H.R.H. the Infante Don Francisco de Paula of the arrangements that concern his august family. | La Reina Cristina juzgará sin duda, en su sabiduría, [d]e la oportunidad de dar conocimiento a S. A. R. el infante don Francisco de Paula de las disposiciones que conciernen a su augusta familia. |
 <!-- /texto -->
 
@@ -117,7 +117,7 @@ Spelling and punctuation are modern. `[ ]` is a word or letter supplied from the
 | 126 · 127 · 129 | nothing | Inferred: they come after 125, the "z" |
 | 18 · 28 · 53 · 183 | no certain value | From the sentence: King of Naples, Don Carlos, Spain and the queen (inferred) |
 
-**One exception.** 116 should be "q" and is "s" in all six places where it appears on the front.
+**One exception.** 116 should be "q" and is "s" in five of the six places where it appears on the front. In the sixth, "jonction", the word needs "o", which is 114.
 
 **How to read it.** This is how the note is introduced:
 
@@ -130,6 +130,12 @@ Spelling and punctuation are modern. `[ ]` is a word or letter supplied from the
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections stay below, as they were written.*
+
+### A correction, and the line-by-line reading · 30 December 2026
+
+- **116 is not always "s".** We had written that it was, in all six places on the front. It is five: in "jonction" the word needs "o". We looked at the photograph again and the number is clear, so it is a slip by the person who enciphered it.
+- **The [line-by-line reading](resultados/renglones.md) is added:** the signs, what the table gives untouched, and the reading, with every letter supplied, changed or doubtful marked.
+- **Count:** of 208 words, 7 are not read (four word numbers and three gaps) and 10 are doubtful.
 
 ### First reading · 30 December 2026
 
@@ -173,6 +179,7 @@ The score measures how much the pairs of letters resemble those of French: the c
 | [`lectura_burdeos_1837.md`](lectura_burdeos_1837.md) | The same reading, in Spanish |
 | [`informe_burdeos_1837.md`](informe_burdeos_1837.md) | Working record: steps, test and decisions (in Spanish) |
 | [`transcripcion/`](transcripcion) | The signs as copied, line by line |
+| [`resultados/renglones.md`](resultados/renglones.md) | Signs, table output and reading, line by line |
 | [`resultados/literal.txt`](resultados/literal.txt) | What the table gives, with nothing mended |
 | [`analisis/tabla_v1.py`](analisis/tabla_v1.py) | The closed table |
 | [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) | Origin of the photographs and bibliography (in Spanish) |

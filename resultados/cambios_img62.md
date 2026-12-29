@@ -18,5 +18,6 @@ Se copian como están. Casi todas son el número vecino del que haría falta (in
 | 5 | 104 78 562 | d d m | d e s |
 | 10 | 78 | d | e |
 | 15 | 78 104 | d d | d e |
+| 17 | 116 | s | o |
 | 21 | 89 | p | u |
 | 25 | 104 | d | e |

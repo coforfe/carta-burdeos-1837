@@ -31,7 +31,7 @@ Registro de trabajo. La lectura está en [`lectura_burdeos_1837.md`](lectura_bur
 ## Decisiones
 
 - La tabla cerrada no se toca. 213 «le», 215 «les» y 218 «ses» se añadieron después, solo en la lectura.
-- 116 vale «s» y no «q», como daría la regla. Se puso como excepción antes de abrir la vuelta.
+- 116 vale «s» y no «q», como daría la regla. Se puso como excepción antes de abrir la vuelta. El 30 de diciembre, al hacer la lectura renglón a renglón, se vio que en «jonction» pide «o» (`resultados/notas_img63.md`).
 - La primera idea fue que el tío era Luis Felipe de Francia. Se cambió por don Carlos al ver la genealogía y el memorial. Sigue siendo inferido.
 - Las imágenes 68-73 («Clave») parecen de otro sistema y no se han leído.
 

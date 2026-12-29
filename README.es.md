@@ -74,7 +74,7 @@ La ortografía y la puntuación son modernas. `[ ]` es una palabra o letra supue
 | et de mettre à exécution un plan de jonction qui non seulement garantit des intérêts matériels de [la] famille royale, mais conserve aux augustes filles [de] la Reine Christine un rang qui plus tard fixera l'avenir de la manière la plus honorable. | y que ponga en ejecución un plan de unión que no solo garantiza intereses materiales de [la] familia real, sino que conserva a las augustas hijas [de] la Reina Cristina un rango que más tarde fijará el porvenir de la manera más honrosa. | and to carry out a plan of union which not only guarantees material interests of [the] royal family, but keeps for the august daughters [of] Queen Christina a rank which will later settle the future in the most honourable manner. |
 | [18] espère que [183] écoutera sa voix et [ses] conseils, qui proviennent de la vive tendresse | [18] espera que [183] escuchará su voz y [sus] consejos, que proceden de la viva ternura | [18] hopes that [183] will listen to his voice and [his] counsels, which come from the lively tenderness |
 | qu'[…]poussant pas [les] démarches fraternelles que sa sincère amitié lui a fait entreprendre, el[le]s […] auront pour résulta[t …] stable | que […] no rechazando [las] gestiones fraternales que su sincera amistad le ha hecho emprender, […] tendrán por resultado […] estable | that […] not rejecting [the] brotherly steps which his sincere friendship has made him undertake, they […] will have as their result […] stable |
-| et [q]ui donnera aux yeux de l'Europe [le] glorieux mérite d'avoir mis [f]in au fléau dévastateur qui désole [53]. | y que dará a los ojos de Europa [el] glorioso mérito de haber puesto [f]in al azote devastador que asola [53]. | and which will give, in the eyes of Europe, [the] glorious merit of having put an [e]nd to the devastating scourge that lays waste [53]. |
+| et [q]ui donnera aux yeux de l'Europe [le] [g]lorieux mérite d'avoir mis [f]in au fléau dévastateur qui désole [53]. | y que dará a los ojos de Europa [el] [g]lorioso mérito de haber puesto [f]in al azote devastador que asola [53]. | and which will give, in the eyes of Europe, [the] [g]lorious merit of having put an [e]nd to the devastating scourge that lays waste [53]. |
 | La Reine Christine jugera sans doute dans sa sagesse [d]e l'opportunité de donner connaissance à S. A. R. l'infant don Francisco de Paule des dispositions qui concernent son auguste famille. | La Reina Cristina juzgará sin duda, en su sabiduría, [d]e la oportunidad de dar conocimiento a S. A. R. el infante don Francisco de Paula de las disposiciones que conciernen a su augusta familia. | Queen Christina will no doubt judge in her wisdom whether it is timely to inform H.R.H. the Infante Don Francisco de Paula of the arrangements that concern his august family. |
 <!-- /texto -->
 
@@ -117,7 +117,7 @@ La ortografía y la puntuación son modernas. `[ ]` es una palabra o letra supue
 | 126 · 127 · 129 | nada | Inferido: siguen a 125, la «z» |
 | 18 · 28 · 53 · 183 | sin valor seguro | Por la frase: rey de Nápoles, don Carlos, España y la reina (inferido) |
 
-**Una excepción.** 116 debería ser «q» y es «s» en los seis sitios de la cara donde aparece.
+**Una excepción.** 116 debería ser «q» y es «s» en cinco de los seis sitios de la cara donde aparece. En el sexto, «jonction», la palabra pide «o», que es 114.
 
 **Cómo se lee.** Así empieza la nota:
 
@@ -130,6 +130,12 @@ La ortografía y la puntuación son modernas. `[ ]` es una palabra o letra supue
 ## Cambios recientes y conclusiones
 
 *Lo último, primero. Los apartados anteriores se conservan debajo tal como se escribieron.*
+
+### Una corrección y la lectura renglón a renglón · 30 de diciembre de 2026
+
+- **El 116 no siempre es «s».** Habíamos escrito que lo era en los seis sitios de la cara. Son cinco: en «jonction» la palabra pide «o». Se volvió a mirar la foto y el número está claro, así que es un descuido de quien cifró.
+- **Se añade la [lectura renglón a renglón](resultados/renglones.md):** los signos, lo que da la tabla sin tocar y la lectura, con cada letra puesta, cambiada o dudosa marcada.
+- **Recuento:** de 208 palabras, 7 no se leen (cuatro números de palabra y tres huecos) y 10 son dudosas.
 
 ### Primera lectura · 30 de diciembre de 2026
 
@@ -173,6 +179,7 @@ La nota mide cuánto se parecen los pares de letras a los del francés: cuanto m
 | [`lectura_burdeos_1837.en.md`](lectura_burdeos_1837.en.md) | La misma lectura, en inglés |
 | [`informe_burdeos_1837.md`](informe_burdeos_1837.md) | Registro de trabajo: pasos, prueba y decisiones |
 | [`transcripcion/`](transcripcion) | Los signos copiados, renglón a renglón |
+| [`resultados/renglones.md`](resultados/renglones.md) | Signos, salida de la tabla y lectura, renglón a renglón |
 | [`resultados/literal.txt`](resultados/literal.txt) | Lo que da la tabla, sin arreglar nada |
 | [`analisis/tabla_v1.py`](analisis/tabla_v1.py) | La tabla cerrada |
 | [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) | De dónde salen las fotos y la bibliografía |

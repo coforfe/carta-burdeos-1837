@@ -26,3 +26,20 @@ for f, es in (("README.md", 0), ("README.es.md", 1), ("lectura_burdeos_1837.md",
         t, q = re.subn(f"<!-- {marca} -->.*?<!-- /{marca} -->", lambda _: f"<!-- {marca} -->\n{cuerpo}\n<!-- /{marca} -->", t, flags=re.S); k += q
     p.write_text(t, encoding="utf8"); print(f, k, "bloques")
 print("casillas vistas:", n, "de 100")
+
+# renglón a renglón: signos, salida de la tabla sin tocar y lectura
+def salida(b):
+    o = ""
+    for x in b.split():
+        v = None if x == "[?]" else m.T.get(x.rstrip("?"))
+        o += "¿" if x == "[?]" else (v if v is not None and len(v) < 2 else f"[{v or x}]")+("?" if x[-1] == "?" else "")
+    return o
+L = [l.split("\t") for l in (R/"transcripcion/lectura_renglones.tsv").read_text(encoding="utf8").splitlines()]
+S = {}
+for h, f in (("cara", "img62_revision"), ("vuelta", "img63")):
+    for l in (R/f"transcripcion/{f}.txt").read_text(encoding="utf8").splitlines():
+        if l and l[0] != "#": S[h, l.split(" | ")[0]] = l.split(" | ")[1]
+assert set(S) == {(h, k) for h, k, _ in L}
+o = ["# Line by line · Renglón a renglón", "", "`{x}` = letter the key does not give, supplied or changed · letra que la tabla no da, puesta o cambiada. `{-x}` = letter left out · letra que sobra. `[?x]` = doubtful · dudosa. `[...]` = not read · sin leer. `[28]` = word number without value · número de palabra sin valor. `i_` = i̲. `?` = doubtful sign · signo dudoso. `¿` = undecided sign · signo sin decidir.", "", "| Side | Line | Cipher | Key output | Reading |", "|:---:|:---:|:---|:---|:---|"]
+o += [f"| {'62' if h == 'cara' else '63'} | {k} | `{S[h, k]}` | `{salida(S[h, k])}` | {t} |" for h, k, t in L]
+(R/"resultados/renglones.md").write_text("\n".join(o)+"\n", encoding="utf8"); print("renglones:", len(L))
