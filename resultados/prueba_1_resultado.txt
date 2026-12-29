@@ -1,0 +1,5 @@
+signos 381; con valor 368 (96.6 %; se pedía 90)
+letras 351; coinciden con la lectura 335 (95.4 %; se pedía 85)
+no coinciden: 3:88=o/- 5:92=s/c 6:u?=p/t 6:104?=d/- 6:120?=u/- 6:i_=i/- 7:i_=i/- 7:x=s/- 7:t=o/- 7:79=e/- 8:i=d/- 8:x?=s/x 10:i=d/i 13:f=a/- 13:104?=d/- 19:R?=m/g
+texto francés: 69594 letras; signos distintos usados: 59
+parecido con el francés: tabla -2.540; barajadas media -4.887, máxima -3.925, desviación 0.270; iguales o mejores: 0 de 1000

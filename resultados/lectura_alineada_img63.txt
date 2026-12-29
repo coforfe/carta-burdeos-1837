@@ -1,0 +1,20 @@
+# Lectura de la vuelta, signo a signo, escrita después de aplicar la tabla. * = signo de palabra o puntuación; - = el signo no encaja en la lectura; ¿ = signo no decidido por la forma.
+1 | t * c o n s e i l s q u i p r o v i e
+2 | n n e n t d e * v i v e t e n d r e
+3 | s s e q u * p o - u s s a n t p a s * d e m
+4 | a r c h e s f r a t e r n e l l e s q u e
+5 | * s i n c e r e a m i t i e l u i a f a i t
+6 | e n t r e p r e n d r - e l s - - a
+7 | u r o n t p o u r r e s u l t a ¿ - - ¿ - -
+8 | s t a b l e - e t * i d o n n e r a u x y e u x
+9 | d e l * e u r o p e * ¿ l o r i e u x m e
+10 | r i t e d * a v o i r m i s ¿ i n a u f l e a
+11 | u d e v a s t a t e u r q u i d e * s o e
+12 | * * * j u g e ¿ a s a n s d o u t e d a n s s
+13 | a - - g e s s e ¿ e l * o p p o r t
+14 | u ¿ n i ¿ e * d e d o n n e r c o n n a i s
+15 | s a n c e a * s * a * r * l * i n f a
+16 | n t d o n f r a n c i s c o d e
+17 | p a u l e d e s d i s p o s i t i
+18 | o n s q u i c o n c e r n e n t
+19 | s o n a u g u s t e f a m i l l e * *
