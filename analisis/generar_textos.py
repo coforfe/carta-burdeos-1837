@@ -13,7 +13,7 @@ n = sum(x in vis for f in filas for x in f)
 def clave(es):
     c = ["Letra", "1.ª", "2.ª", "3.ª", "4.ª"] if es else ["Letter", "1st", "2nd", "3rd", "4th"]
     def med(i): return [f"**{A[i]}**"]+[cel(f[i]) for f in filas] if i < 25 else [""]*5
-    o = ["| "+" | ".join(c+[""]+c)+" |", "|"+":---:|"*11]+["| "+" | ".join(med(i)+[""]+med(i+13))+" |" for i in range(13)]+[""]
+    o = ["| "+" | ".join(c+c)+" |", "|"+":---:|"*10]+["| "+" | ".join(med(i)+med(i+13))+" |" for i in range(13)]+[""]
     o.append(f"*En negrita, las {n} casillas de 100 que se han visto en las dos cartas. Las demás salen de la regla.*" if es else f"*In bold, the {n} boxes out of 100 seen in the two letters. The rest come from the rule.*")
     return "\n".join(o)
 P = [l.split("\t") for l in (R/"transcripcion/lectura_pasajes.tsv").read_text(encoding="utf8").splitlines()[1:]]
