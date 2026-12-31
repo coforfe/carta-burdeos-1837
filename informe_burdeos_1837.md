@@ -5,7 +5,7 @@ Registro de trabajo. La lectura está en [`lectura_burdeos_1837.md`](lectura_bur
 ## De qué se partía
 
 - En el mismo expediente hay una carta de Toulouse (imágenes 28 y 29) con letras de la época escritas encima de los números. De ahí salió una primera lista de equivalencias, con dos vueltas del alfabeto.
-- La carta de Burdeos no lleva letras encima. Solo se han mirado esas cuatro imágenes, en el visor de PARES.
+- La carta de Burdeos no lleva letras encima. Al principio solo se miraron esas cuatro imágenes, en el visor de PARES.
 
 ## Cómo se hizo
 
@@ -16,6 +16,17 @@ Registro de trabajo. La lectura está en [`lectura_burdeos_1837.md`](lectura_bur
 5. **Copia de la vuelta** en `transcripcion/img63.txt`, y prueba 1.
 6. **Repaso de la cara** con la tinta separada, en `transcripcion/img62_revision.txt`. Motivos en `resultados/cambios_img62.md`. Se hizo cuando el texto ya se entendía.
 7. **Contexto.** Después de leerla se buscó quién podía ser el «tío». El memorial napolitano que publicó Urquijo Goitia apuntó a don Carlos.
+
+## La mejora del 31 de diciembre de 2026, en orden
+
+1. **Segunda copia de la vuelta, a ciegas** (`transcripcion/img63_B.txt`). La hizo otro modelo, sin ver la tabla, la lectura ni la primera copia.
+2. **Cotejo y consenso** (`resultados/cotejo_img63.md`): 334 de 388 signos iguales. Se revisaron 85 y 33 siguen dudosos.
+3. **Recuento** (`resultados/recuento_tras_copia_B.md`): de 145 a 146 palabras seguras.
+4. **Sobrescrito** (`resultados/sobrescrito_img64.md`): don Manuel de Gaviria, Madrid.
+5. **Repaso del expediente en miniatura** (`resultados/expediente_miniaturas.md`), para buscar los números 18, 28, 53 y 183. Ahí apareció el descifrado de la época, en las imágenes 49 y 50, y el borrador de respuesta a «Mr. Muller», en la 48.
+6. **Prueba 2 y corrección** de la lectura, ya con ese texto delante.
+
+Los pasos 1 a 4 se cerraron antes de ver el descifrado. El 6, después.
 
 ## Pruebas
 
@@ -28,13 +39,25 @@ Registro de trabajo. La lectura está en [`lectura_burdeos_1837.md`](lectura_bur
 
 **Contra letras de la época:** en la carta de Toulouse la tabla coincide en 133 de 142 signos. Las 9 diferencias son todas la «i» sin raya, que allí vale también «i». No es una prueba independiente: la tabla salió en parte de ahí.
 
+### Prueba 2 · ¿Dice lo mismo la tabla cerrada que el descifrado de 1837? (2026-12-31)
+
+- **Script:** `analisis/prueba_2.py`. **Semilla:** 18370002. **Resultado:** `resultados/prueba_2_resultado.txt`.
+- **Antes de mirar** (`resultados/prueba_2_antes_de_mirar.md`): al menos 0,75 de las letras del descifrado, y muy por encima de las tablas barajadas.
+- **Resultado: pasa.** La tabla v1 da el 87,3 % de las 884 letras. De 1.000 tablas barajadas, la mejor da el 39,1 % y la media es del 21,3 %.
+- **Límite:** cuando se escribió la predicción ya se había leído el descifrado. La medida es limpia porque la tabla, la lectura y las copias eran anteriores, no porque el resultado fuera una sorpresa. Parte de lo que falta son números de palabra que la v1 no conocía y palabras que el descifrado cambia.
+
 ## Decisiones
 
 - La tabla cerrada no se toca. 213 «le», 215 «les» y 218 «ses» se añadieron después, solo en la lectura.
 - 116 vale «s» y no «q», como daría la regla. Se puso como excepción antes de abrir la vuelta. El 30 de diciembre, al hacer la lectura renglón a renglón, se vio que en «jonction» pide «o» (`resultados/notas_img63.md`).
-- La primera idea fue que el tío era Luis Felipe de Francia. Se cambió por don Carlos al ver la genealogía y el memorial. Sigue siendo inferido.
+- La primera idea fue que el tío era Luis Felipe de Francia. Se cambió por don Carlos al ver la genealogía y el memorial. El 31 de diciembre lo confirmó el descifrado de 1837.
+- 13 se escribe ahora «la Reine Régente», como en el descifrado de esta carta. En la de Toulouse, la nota de la época pone «Reina Cristina».
+- Donde el descifrado de 1837 y los signos no coinciden, se siguen los signos y se anota la diferencia. La excepción es «qui le pousse a»: los signos no hacen frase y se traduce lo que leyeron en 1837.
+- «No rechazando» y «elles […] auront» se retiran.
 - Las imágenes 68-73 («Clave») parecen de otro sistema y no se han leído.
 
 ## Lecturas anteriores
 
-No hemos encontrado ninguna: varias búsquedas en internet y tres en los avisos de Cyphersolver, el 29 de diciembre de 2026. La búsqueda no cubre libros ni tesis.
+**Sí hay una: el descifrado de 1837**, en las imágenes 49 y 50 del mismo expediente. Se encontró el 31 de diciembre de 2026, después de publicar esta lectura.
+
+Publicada no hemos encontrado ninguna: varias búsquedas en internet y tres en los avisos de Cyphersolver, el 29 de diciembre de 2026. La búsqueda no cubre libros ni tesis.

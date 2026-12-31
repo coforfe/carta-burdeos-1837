@@ -1,0 +1,38 @@
+letras del descifrado: 884; de la tabla v1: 834
+parecido de la tabla v1, cerrada antes del hallazgo: 0.8733
+parecido de la tabla v2 (solo descriptivo): 0.9468
+1.000 barajadas: media 0.2127, mejor 0.3914; llegan a la tabla: 0
+
+Tramos distintos (tabla v2 / descifrado), con seis letras de contexto:
+…uslesy | i / —
+…tepard | dm / es
+…eestqu | elles / ond
+…xprime | dnsonnon / r
+…meesoe | — / u
+…losetd | d / e
+…cution | un / le
+…plande | ionctis / donatio
+…rantit | d / l
+…elsdel | — / a
+…auxaug | p / u
+…filles | — / de
+…ixeral | — / eur
+…perequ | d / e
+…essequ | po / ilep
+…epouss | antpas / ea
+…esasin | s / c
+…faiten | p / t
+…prendr | dels / eetqu
+…esulta | iso / tincont
+…tabled | at / el
+…nnerau | s / x
+…leurop | elelorieux / ele
+…oirmis | — / f
+…teurqu | — / i
+…uideso | — / l
+…teiuge | — / r
+…danssa | ad / sa
+…agesse | e / d
+…sedelo | p / —
+…oport | u / —
+…depaul | e / a

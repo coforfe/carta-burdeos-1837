@@ -1,0 +1,95 @@
+Signos alineados: 388 | iguales: 334 (86.1 %) | de ellos sin duda en ninguna: 295 | distintos: 45 | solo A: 2 | solo B: 7
+renglón	puesto	copia A	copia B	qué pasa
+1	2	218	218?219	igual, con duda
+3	22	R?	z	distinto
+5	3	i_	i	distinto
+5	7	w	w?u	igual, con duda
+5	15	—	z?	distinto
+5	15	q	q?9	igual, con duda
+5	16	z?	z?	igual, con duda
+6	1	k	k?	igual, con duda
+6	3	u?	u	igual, con duda
+6	12	104?	k?	distinto
+6	13	—	[?]	distinto
+6	14	q	q?9	igual, con duda
+6	16	120?	12?	distinto
+6	18	f?	f?	igual, con duda
+6	19	—	[?]	distinto
+7	11	k?	k	igual, con duda
+7	14	111?	211?217	distinto
+7	15	y	y?9	igual, con duda
+7	17	[?]	y?	distinto
+7	19	x	x?	igual, con duda
+7	20	[?]	h?k	distinto
+8	4	g	y?9	distinto
+8	5	q	q?9	igual, con duda
+8	6	k	[?]	distinto
+8	7	i	i?	igual, con duda
+8	8	k	75	distinto
+8	9	y	q?9	distinto
+8	10	2	z	distinto
+8	13	114?	112?114	la otra opción coincide
+8	15	113	113?112	igual, con duda
+8	17	91?	91	igual, con duda
+8	20	—	[?]	distinto
+8	20	x?	x?s	igual, con duda
+8	21	d?	[?]	distinto
+8	22	k	—	distinto
+9	3	q	q?9	igual, con duda
+9	6	z?	s?x	distinto
+9	8	88?	85?82	distinto
+9	12	[?]	[?]	igual, con duda
+9	13	q	7?y	distinto
+9	14	t	t?	igual, con duda
+9	15	w	x?	distinto
+9	17	79	89	distinto
+9	20	86	84?87	distinto
+10	2	i_	i	distinto
+10	3	y	q?9	distinto
+10	6	1	1?7	igual, con duda
+10	15	[?]	6?	distinto
+10	16	i	i_	distinto
+10	17	s?	s	igual, con duda
+10	19	z	x	distinto
+11	11	94	94?92	igual, con duda
+11	12	117?	117	igual, con duda
+11	15	i_	[tachado]	distinto
+11	16	—	9?	distinto
+11	20	88	87?88	la otra opción coincide
+12	1	53	53?55	igual, con duda
+12	2	4?	h?	distinto
+12	6	81	81?87	igual, con duda
+12	8	[?]	94?92	distinto
+12	22	x	a?x	la otra opción coincide
+13	1	75	75?72	igual, con duda
+13	3	104?	104	igual, con duda
+13	9	[?]	79?	distinto
+13	11	q	q?9	igual, con duda
+13	12	—	[?]	distinto
+13	12	1	1?h	igual, con duda
+13	13	88	82	distinto
+14	2	[?]	f	distinto
+14	3	—	z?2	distinto
+14	3	s	s?	igual, con duda
+14	5	[?]	y?	distinto
+14	7	2	z	distinto
+14	10	i	i?	igual, con duda
+14	15	91?	94?91	la otra opción coincide
+15	8	92	92?98	igual, con duda
+15	9	4?	h?	distinto
+15	11	2?	x?	distinto
+15	13	4?	h?	distinto
+15	15	1	h?k	distinto
+15	18	106	166?	distinto
+16	1	113?	112?113	la otra opción coincide
+16	7	91?	91?97	igual, con duda
+16	9	113	113?112	igual, con duda
+16	16	k	75?15	distinto
+17	1	89	89?	igual, con duda
+17	7	k	k?10	igual, con duda
+18	4	90	90?92	igual, con duda
+18	13	87	87?81	igual, con duda
+19	3	s	s?	igual, con duda
+19	6	R?	w	distinto
+19	18	100	1004?104	distinto
+19	19	4	—	distinto
