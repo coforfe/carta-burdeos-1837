@@ -35,6 +35,7 @@ Los pasos 1 a 4 se cerraron antes de ver el descifrado. El 6, después.
 3. **Cotejo** (`analisis/cotejo_img62.py`): 407 de 496 signos iguales (82,1 %) si «/» es «f»; 385 de 493 (78,1 %) sin esa equivalencia. La equivalencia se decidió después de ver la primera cifra.
 4. **Decisiones en la imagen** (`analisis/consenso_img62.py`, `resultados/cotejo_img62.md`): 32 sitios por la regla; 49 revisados en palabras seguras, 16 decididos por la forma y 33 que siguen dudosos. Consenso en `transcripcion/img62_consenso.txt`.
 5. **Recuento** (`resultados/recuento_v3.md`): de 154 a 132 palabras seguras.
+6. **Segunda mirada a los 74 huecos** (`resultados/huecos_v4_resultado.md`, 2-1-2027): no cambia ninguna; el máximo posible sin rehacer decisiones ya tomadas era 150.
 
 Durante el paso 4 el visor de PARES mezcló imágenes de otro documento abierto en la misma sesión. Se comprobó el tamaño de cada imagen antes de mirarla (la 62 mide 1001 × 1208).
 

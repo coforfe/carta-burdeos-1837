@@ -143,6 +143,7 @@ La ortografía y la puntuación son modernas. `[ ]` es una palabra o letra supue
 - **Cuánto coinciden:** 407 de 496 signos (82,1 %), si el trazo largo que esa copia escribe «/» es la «f» de la primera. Sin esa equivalencia, decidida después de ver la primera cifra, 385 de 493 (78,1 %). La regla pedía el 80 %.
 - **Cómo se decidieron las diferencias:** solo por la forma del signo, comparándolo con signos de la misma hoja en los que coinciden las dos copias, y sin mirar cuántas palabras faltaban para ningún umbral. Lo que la forma no decide sigue dudoso. Quien decidió conocía la lectura ([cotejo y motivos](resultados/cotejo_img62.md)).
 - **Resultado: la cuenta baja.** De 206 palabras, 132 son seguras (64,1 %), 39 tienen algún signo dudoso y 35 son huecos. Antes eran 154 seguras (74,8 %). Con las dudosas, el 83,0 % ([recuento](resultados/recuento_v3.md)).
+- **Segunda mirada a los 74 huecos (2 de enero de 2027): no cambia nada.** El visor no da más de 1.001 × 1.208 píxeles, la imagen de las copias. Aunque se resolvieran todas las palabras que no se habían mirado, serían 150 (72,8 %). Varios huecos son descuidos de quien cifró, que la foto confirma (104 por 105 en «de» y «que», 87 por 86 en «nom»). Detalle en [`resultados/huecos_v4_resultado.md`](resultados/huecos_v4_resultado.md).
 - **La lectura no cambia de palabras.** Baja la seguridad de 23 y sube la de una. En «non» y «royale», la segunda copia lee un signo que la tabla no da para esa letra: quedan como huecos.
 
 ### El descifrado de 1837 y una frase corregida · 31 de diciembre de 2026
