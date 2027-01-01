@@ -137,6 +137,14 @@ Spelling and punctuation are modern. `[ ]` is a word or letter supplied from the
 
 *Latest first. Earlier sections stay below, as they were written.*
 
+### A second, blind copy of the front · 1 January 2027
+
+- **What was done:** another copy of the signs of the front. It was made by a subagent that saw neither the table, nor the reading, nor the language, nor the first copy. The rules for comparing them were written first ([rules](resultados/copia_B_cara_reglas.md), in Spanish).
+- **How well they agree:** 407 of 496 signs (82.1%), if the long stroke that this copy writes "/" is the "f" of the first. Without that equivalence, decided after seeing the first figure, 385 of 493 (78.1%). The rule asked for 80%.
+- **How the differences were decided:** by the shape of the sign only, comparing it with signs on the same sheet on which both copies agree, and without looking at how many words were missing for any threshold. What the shape does not decide stays doubtful. The person deciding knew the reading ([comparison and reasons](resultados/cotejo_img62.md), in Spanish).
+- **Result: the count goes down.** Of 206 words, 132 are safe (64.1%), 39 have a doubtful sign and 35 are gaps. Before, 154 were safe (74.8%). With the doubtful ones, 83.0% ([count](resultados/recuento_v3.md), in Spanish).
+- **The reading keeps the same words.** 23 become less certain and one more certain. In "non" and "royale", the second copy reads a sign that the table does not give for that letter: they become gaps.
+
 ### The decipherment of 1837, and one sentence corrected · 31 December 2026
 
 **In one sentence:** the file keeps the decipherment made in 1837, and it says almost the same as this reading.
@@ -174,6 +182,7 @@ Spelling and punctuation are modern. `[ ]` is a word or letter supplied from the
 |:---:|:---|:---|
 | 1 | Does the table closed with the front work on the back? | **Yes.** 96.6% of the signs have a value (90% was required) and 95.4% of the letters agree with the reading (85% was required). None of 1,000 shuffled tables comes close: −2.540 against −3.925 |
 | 2 | Does the closed table say the same as the decipherment of 1837? | **Yes.** It gives 87.3% of its 884 letters (75% was required). The best of 1,000 shuffled tables gives 39.1% |
+| 3 | Do two separate copies of the front agree? | **Just.** 82.1% of the signs, if "/" is "f"; 78.1% without that equivalence, which was decided afterwards (80% was required) |
 
 In test 1, the score measures how much the pairs of letters resemble those of French: the closer to 0, the more French. What was expected was written down [before opening the back](resultados/prueba_1_antes_de_mirar.md) (in Spanish). In test 2 it was written down [before computing](resultados/prueba_2_antes_de_mirar.md) (in Spanish), but the decipherment had already been read.
 
@@ -181,12 +190,12 @@ In test 1, the score measures how much the pairs of letters resemble those of Fr
 
 1. Find out who Mr. Muller was and read the rest of the file in full.
 2. Read the signature of the Toulouse letter.
-3. Make a second, blind copy of the front.
+3. Have a person look at the signs of the 39 doubtful words in the photograph ([list](resultados/recuento_v3.md), in Spanish).
 4. Have an expert in the period review the reading.
 
 ## Limits
 
-- **The first copy of the back was not blind.** Many values were already recognised while copying, and that helps the table. The second one was blind. There is only one copy of the front.
+- **The first copy of the back was not blind.** Many values were already recognised while copying, and that helps the table. The second one was blind. The front also has two copies; the second is blind. All four were made by Claude models.
 - **The reading the letters are compared with is our own.** The 95.4% measures whether table and reading agree, not whether the reading is right. Test 2 measures that better.
 - **The changes of 31 December were made knowing the decipherment of 1837.** They are not an independent test.
 - The hash of the table was saved on this computer; no outside party vouches for the time.
@@ -203,6 +212,8 @@ In test 1, the score measures how much the pairs of letters resemble those of Fr
 | [`transcripcion/`](transcripcion) | The signs as copied, line by line |
 | [`resultados/renglones.md`](resultados/renglones.md) | Signs, table output and reading, line by line |
 | [`resultados/literal.txt`](resultados/literal.txt) | What the table gives, with nothing mended |
+| [`resultados/cotejo_img62.md`](resultados/cotejo_img62.md) | The two copies of the front compared, with the reason for each decision (in Spanish) |
+| [`resultados/recuento_v3.md`](resultados/recuento_v3.md) | Word count with both copies of the front (in Spanish) |
 | [`transcripcion/img49-50_descifrado_1837.txt`](transcripcion/img49-50_descifrado_1837.txt) | The decipherment of 1837, copied |
 | [`resultados/prueba_2_resultado.txt`](resultados/prueba_2_resultado.txt) | The table against that decipherment, with the places where they differ (in Spanish) |
 | [`analisis/tabla_v1.py`](analisis/tabla_v1.py) | The closed table |

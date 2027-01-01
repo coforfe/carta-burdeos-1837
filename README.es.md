@@ -137,6 +137,14 @@ La ortografía y la puntuación son modernas. `[ ]` es una palabra o letra supue
 
 *Lo último, primero. Los apartados anteriores se conservan debajo tal como se escribieron.*
 
+### Segunda copia de la cara, a ciegas · 1 de enero de 2027
+
+- **Qué se hizo:** otra copia de los signos de la cara. La hizo un subagente que no vio la tabla, la lectura, el idioma ni la primera copia. Las reglas para compararlas se escribieron antes ([reglas](resultados/copia_B_cara_reglas.md)).
+- **Cuánto coinciden:** 407 de 496 signos (82,1 %), si el trazo largo que esa copia escribe «/» es la «f» de la primera. Sin esa equivalencia, decidida después de ver la primera cifra, 385 de 493 (78,1 %). La regla pedía el 80 %.
+- **Cómo se decidieron las diferencias:** solo por la forma del signo, comparándolo con signos de la misma hoja en los que coinciden las dos copias, y sin mirar cuántas palabras faltaban para ningún umbral. Lo que la forma no decide sigue dudoso. Quien decidió conocía la lectura ([cotejo y motivos](resultados/cotejo_img62.md)).
+- **Resultado: la cuenta baja.** De 206 palabras, 132 son seguras (64,1 %), 39 tienen algún signo dudoso y 35 son huecos. Antes eran 154 seguras (74,8 %). Con las dudosas, el 83,0 % ([recuento](resultados/recuento_v3.md)).
+- **La lectura no cambia de palabras.** Baja la seguridad de 23 y sube la de una. En «non» y «royale», la segunda copia lee un signo que la tabla no da para esa letra: quedan como huecos.
+
 ### El descifrado de 1837 y una frase corregida · 31 de diciembre de 2026
 
 **En una frase:** el expediente guarda el descifrado que se hizo en 1837, y dice casi lo mismo que esta lectura.
@@ -174,6 +182,7 @@ La ortografía y la puntuación son modernas. `[ ]` es una palabra o letra supue
 |:---:|:---|:---|
 | 1 | ¿Funciona en la vuelta la tabla cerrada con la cara? | **Sí.** Tienen valor el 96,6 % de los signos (se pedía el 90 %) y coinciden con la lectura el 95,4 % de las letras (se pedía el 85 %). De 1.000 tablas barajadas, ninguna se acerca: −2,540 frente a −3,925 |
 | 2 | ¿Dice lo mismo la tabla cerrada que el descifrado de 1837? | **Sí.** Da el 87,3 % de sus 884 letras (se pedía el 75 %). La mejor de 1.000 tablas barajadas, el 39,1 % |
+| 3 | ¿Coinciden dos copias de la cara hechas por separado? | **Por poco.** El 82,1 % de los signos, si «/» es «f»; el 78,1 % sin esa equivalencia, que se decidió después (se pedía el 80 %) |
 
 En la prueba 1, la nota mide cuánto se parecen los pares de letras a los del francés: cuanto más cerca de 0, más francés. Lo que se esperaba quedó escrito [antes de abrir la vuelta](resultados/prueba_1_antes_de_mirar.md). En la prueba 2 quedó escrito [antes de calcular](resultados/prueba_2_antes_de_mirar.md), pero ya se había leído el descifrado.
 
@@ -181,12 +190,12 @@ En la prueba 1, la nota mide cuánto se parecen los pares de letras a los del fr
 
 1. Averiguar quién era Mr. Muller y leer entero el resto del expediente.
 2. Leer la firma de la carta de Toulouse.
-3. Hacer una segunda copia a ciegas de la cara.
+3. Que una persona mire en la foto los signos de las 39 palabras dudosas ([lista](resultados/recuento_v3.md)).
 4. Pedir a una persona experta en la época que revise la lectura.
 
 ## Límites
 
-- **La primera copia de la vuelta no fue ciega.** Al copiar ya se reconocían muchos valores, y eso ayuda a la tabla. La segunda sí lo fue. De la cara solo hay una.
+- **La primera copia de la vuelta no fue ciega.** Al copiar ya se reconocían muchos valores, y eso ayuda a la tabla. La segunda sí lo fue. La cara tiene también dos copias; la segunda, a ciegas. Las cuatro las hicieron modelos de Claude.
 - **La lectura con la que se comparan las letras es la nuestra.** El 95,4 % mide si la tabla y la lectura se entienden, no si la lectura es correcta. Eso lo mide mejor la prueba 2.
 - **Los cambios del 31 de diciembre se hicieron conociendo el descifrado de 1837.** No son una prueba independiente.
 - La huella de la tabla se guardó en este equipo; nadie de fuera da fe de la hora.
@@ -203,6 +212,8 @@ En la prueba 1, la nota mide cuánto se parecen los pares de letras a los del fr
 | [`transcripcion/`](transcripcion) | Los signos copiados, renglón a renglón |
 | [`resultados/renglones.md`](resultados/renglones.md) | Signos, salida de la tabla y lectura, renglón a renglón |
 | [`resultados/literal.txt`](resultados/literal.txt) | Lo que da la tabla, sin arreglar nada |
+| [`resultados/cotejo_img62.md`](resultados/cotejo_img62.md) | Las dos copias de la cara, comparadas, con el motivo de cada decisión |
+| [`resultados/recuento_v3.md`](resultados/recuento_v3.md) | Recuento por palabras con las dos copias de la cara |
 | [`transcripcion/img49-50_descifrado_1837.txt`](transcripcion/img49-50_descifrado_1837.txt) | El descifrado de 1837, copiado |
 | [`resultados/prueba_2_resultado.txt`](resultados/prueba_2_resultado.txt) | La tabla contra ese descifrado, con los sitios donde difieren |
 | [`analisis/tabla_v1.py`](analisis/tabla_v1.py) | La tabla cerrada |

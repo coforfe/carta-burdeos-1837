@@ -28,6 +28,16 @@ Registro de trabajo. La lectura está en [`lectura_burdeos_1837.md`](lectura_bur
 
 Los pasos 1 a 4 se cerraron antes de ver el descifrado. El 6, después.
 
+## La mejora del 1 de enero de 2027, en orden
+
+1. **Reglas, antes de la copia** (`resultados/copia_B_cara_reglas.md`): cómo se comparan las dos copias, cómo se decide y cómo se cuenta. Se da el resultado aunque baje.
+2. **Segunda copia de la cara, a ciegas** (`transcripcion/img62_B.txt`). La hizo un subagente, en su propia pestaña, sin ver la tabla, la lectura, el idioma ni la primera copia. Se guardó tal como llegó.
+3. **Cotejo** (`analisis/cotejo_img62.py`): 407 de 496 signos iguales (82,1 %) si «/» es «f»; 385 de 493 (78,1 %) sin esa equivalencia. La equivalencia se decidió después de ver la primera cifra.
+4. **Decisiones en la imagen** (`analisis/consenso_img62.py`, `resultados/cotejo_img62.md`): 32 sitios por la regla; 49 revisados en palabras seguras, 16 decididos por la forma y 33 que siguen dudosos. Consenso en `transcripcion/img62_consenso.txt`.
+5. **Recuento** (`resultados/recuento_v3.md`): de 154 a 132 palabras seguras.
+
+Durante el paso 4 el visor de PARES mezcló imágenes de otro documento abierto en la misma sesión. Se comprobó el tamaño de cada imagen antes de mirarla (la 62 mide 1001 × 1208).
+
 ## Pruebas
 
 ### Prueba 1 · ¿Funciona en la vuelta la tabla cerrada con la cara? (2026-12-29)

@@ -6,7 +6,7 @@ def lee(p):
     d = {}
     for l in (R/p).read_text(encoding="utf-8").splitlines():
         if l.startswith("#") or "|" not in l: continue
-        n, t = l.split("|", 1); d[n.strip()] = t.split()
+        n, t = l.split("|", 1); d[n.strip()] = ["f" if x == "/" else x for x in t.split()]   # B escribe «/» el trazo largo inclinado que A copió como «f»: el mismo signo, otra notación
     return d
 op_ = lambda s: [o for o in s.split("?") if o and not o.startswith("[")]      # "91?90" = duda entre 91 y 90
 base = lambda s: (op_(s) or [s])[0]
