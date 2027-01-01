@@ -1,0 +1,130 @@
+n	palabra	estado	sitio	copiado	letra_esperada	signo_esperado	que_mirar
+3	i	x	CE1.8	i	i	i_	¿i_ en vez de i? (otros con «i»: o, 83, 109, 559)
+6	omise	x	CE1.15	t?	o	t	que sea t (copiado con duda)
+6	omise	x	CE2.2	i	i	i_	¿i_ en vez de i? (otros con «i»: o, 83, 109, 559)
+7	elle	*	CE2.5	222?122	e	222	que sea 222 y no 122
+7	elle	*	CE2.5	222?122	l	222	que sea 222 y no 122
+7	elle	*	CE2.5	222?122	l	222	que sea 222 y no 122
+7	elle	*	CE2.5	222?122	e	222	que sea 222 y no 122
+9	écrit	x	CE2	—	e	k/79/105/555	¿hay un signo de «e» que no copió nadie? (k/79/105/555)
+9	écrit	x	CE2.8	h?	c	h	que sea h (copiado con duda)
+9	écrit	x	CE2.9	91?	r	91	que sea 91 (copiado con duda)
+9	écrit	x	CE2.10	i	i	i_	¿i_ en vez de i? (otros con «i»: o, 83, 109, 559)
+15	avoir	*	C2.1	117?147	r	117	que sea 117 y no 147
+17	bonté	*	C2.4	88?12	o	88	que sea 88 y no 12
+22	yeux	x	C3.5	98?	y	98	que sea 98 (copiado con duda)
+22	yeux	x	C3.6	i_		—	¿sobra i_ o es otro signo?
+25	Majesté	*	C4.2	116?146	s	116	que sea 116 y no 146
+28	suivante	*	C4.13	i_?	i	i_	que sea i_ (copiado con duda)
+29	Par	*	C5.5	89?19	p	89	que sea 89 y no 19
+30	des	x	C5.9	78?	e	79	¿79 en vez de 78?? (otros con «e»: 105, 555, k)
+30	des	x	C5.10	562	s	568	¿568 en vez de 562? (otros con «s»: 92, 116, 118, x)
+31	indications	*	C5.11	i_?	i	i_	que sea i_ (copiado con duda)
+31	indications	*	C5.14	i_?	i	i_	que sea i_ (copiado con duda)
+31	indications	*	C6.4	113?	n	113	que sea 113 (copiado con duda)
+32	récentes	*	C6.6	91?	r	91	que sea 91 (copiado con duda)
+32	récentes	*	C6.9	h?	c	h	que sea h (copiado con duda)
+32	récentes	*	C6.11	s?	n	s	que sea s (copiado con duda)
+32	récentes	*	C6.12	119?	t	119	que sea 119 (copiado con duda)
+34	intention	*	C6.17	i_?	i	i_	que sea i_ (copiado con duda)
+34	intention	*	C7.3	s?	n	s	que sea s (copiado con duda)
+34	intention	*	C7.5	i_?	i	i_	que sea i_ (copiado con duda)
+34	intention	*	C7.6	88?	o	88	que sea 88 (copiado con duda)
+36	l	*	C7.10	111?	l	111	que sea 111 (copiado con duda)
+37	auguste	*	C7.12	101?	a	101	que sea 101 (copiado con duda)
+38	frère	*	C8.2	80?20	f	80	que sea 80 y no 20
+38	frère	*	C8.3	91?94	r	91	que sea 91 y no 94
+38	frère	*	C8.4	555?335	e	555	que sea 555 y no 335
+38	frère	*	C8.6	117?147	r	117	que sea 117 y no 147
+39	de	*	C8.8	78?	d	78	que sea 78 (copiado con duda)
+39	de	*	C8.9	105?	e	105	que sea 105 (copiado con duda)
+40	Sa	*	C8.11	75?73?74	a	75	que sea 75 y no 73 ni 74
+41	Majesté	*	C9.1	x?2	s	x	que sea x y no 2
+46	exprimée	x	C9.16	79?	e	79	que sea 79 (copiado con duda)
+46	exprimée	x	C10.2	89?	p	89	que sea 89 (copiado con duda)
+46	exprimée	x	C10	—	e	k/79/105/555	¿hay un signo de «e» que no copió nadie? (k/79/105/555)
+47	en	x	C10.8	78	e	79	¿79 en vez de 78? (otros con «e»: k, 105, 555)
+48	son	*	C10.10	x?k	s	x	que sea x y no k
+48	son	*	C10.12	s?	n	s	que sea s (copiado con duda)
+49	nom	x	C10.15	87	m	86	¿86 en vez de 87? (otros con «m»: R, r, 112, 562)
+52	bien	*	C10.18	g?9	b	g	que sea g y no 9
+52	bien	*	C11.1	113?118	n	113	que sea 113 y no 118
+54	sœur	x	C11.7	x?	s	x	que sea x (copiado con duda)
+54	sœur	x	C11	—	u	z/94/120/570	¿hay un signo de «u» que no copió nadie? (z/94/120/570)
+55	le	*	C11.11	q?9	l	q	que sea q y no 9
+56	conseil	*	C11.18	i_?	i	i_	que sea i_ (copiado con duda)
+57	qu	*	C12.3	94?941	u	94	que sea 94 y no 941
+59	lui	*	C12.8	z?i_	u	z	que sea z y no i_
+60	donne	*	C12.13	563?502	n	563	que sea 563 y no 502
+62	nouveau	*	C12.18	88?772	o	88	que sea 88 y no 772
+63	est	+	C13	—	e	k/79/105/555	¿hay un signo de «e» que no copió nadie? (k/79/105/555)
+63	est	+	C13	—	s	x/92/116/118/568	¿hay un signo de «s» que no copió nadie? (x/92/116/118/568)
+63	est	+	C13	—	t	y/93/119/569	¿hay un signo de «t» que no copió nadie? (y/93/119/569)
+67	démarches	*	C13.18	112?772	m	112	que sea 112 y no 772
+67	démarches	*	C14.6	118?778	s	118	que sea 118 y no 778
+72	oncle	*	C15.11	s?	n	s	que sea s (copiado con duda)
+72	oncle	*	C15.12	h?	c	h	que sea h (copiado con duda)
+72	oncle	*	C15.13	q?	l	q	que sea q (copiado con duda)
+74	et	*	C15.17	y?	t	y	que sea y (copiado con duda)
+75	de	x	C15.19	104	e	105	¿105 en vez de 104? (otros con «e»: 555, 79, k)
+80	plan	*	C16.17	q?y	l	q	que sea q y no y
+82	jonction	x	C17.7	116	o	114	¿114 en vez de 116? (otros con «o»: 564, 88, t)
+84	non	x	C17	—	n	s/87/113/563	¿hay un signo de «n» que no copió nadie? (s/87/113/563)
+91	la	x	C19	—	a	f/75/101/551	¿hay un signo de «a» que no copió nadie? (f/75/101/551)
+93	royale	x	C20.3	d?a	y	d	que sea d y no a
+93	royale	x	C20.5	y	l	q	¿q en vez de y? (otros con «l»: 85, 111, 561)
+97	augustes	x	C21.4	89	u	94	¿94 en vez de 89? (otros con «u»: z, 120, 570)
+99	de	+	C21	—	d	i/78/104/554	¿hay un signo de «d» que no copió nadie? (i/78/104/554)
+99	de	+	C21	—	e	k/79/105/555	¿hay un signo de «e» que no copió nadie? (k/79/105/555)
+113	manière	*	C23.11	r?z	m	r	que sea r y no z
+119	que	x	C25.4	104	e	105	¿105 en vez de 104? (otros con «e»: 555, 79, k)
+123	voix	*	C25.17	i_?	i	i_	que sea i_ (copiado con duda)
+135	repoussant	x	V3	—	r	w/91/117/567	¿hay un signo de «r» que no copió nadie? (w/91/117/567)
+135	repoussant	x	V3	—	e	k/79/105/555	¿hay un signo de «e» que no copió nadie? (k/79/105/555)
+135	repoussant	x	V3.8	114		—	¿sobra 114 o es otro signo?
+138	démarches	*	V3.22	r?	m	r	que sea r (copiado con duda)
+142	sincère	x	V5.3	i_?	i	i_	que sea i_ (copiado con duda)
+142	sincère	x	V5.5	92	c	77	¿77 en vez de 92? (otros con «c»: h, 103, 553)
+144	lui	*	V5.16	z?	u	z	que sea z (copiado con duda)
+147	entreprendre	x	V6.3	u	t	y	¿y en vez de u? (otros con «t»: 93, 119, 569)
+147	entreprendre	x	V6.12	104?	e	105	¿105 en vez de 104?? (otros con «e»: 555, 79, k)
+148	et	x	V6	—	t	y/93/119/569	¿hay un signo de «t» que no copió nadie? (y/93/119/569)
+149	qui	x	V6.14	q	q	v	¿v en vez de q? (otros con «q»: 90, 566)
+149	qui	x	V6.15	116	u	120	¿120 en vez de 116? (otros con «u»: 570, 94, z)
+152	résultat	x	V7.14	111?211	l	111	que sea 111 y no 211
+152	résultat	x	V7	—	t	y/93/119/569	¿hay un signo de «t» que no copió nadie? (y/93/119/569)
+153	incontestable	x	V7	—	n	s/87/113/563	¿hay un signo de «n» que no copió nadie? (s/87/113/563)
+153	incontestable	x	V7.19	x	c	h	¿h en vez de x? (otros con «c»: 77, 103, 553)
+153	incontestable	x	V7	—	n	s/87/113/563	¿hay un signo de «n» que no copió nadie? (s/87/113/563)
+153	incontestable	x	V7	—	t	y/93/119/569	¿hay un signo de «t» que no copió nadie? (y/93/119/569)
+153	incontestable	x	V8.6	k?	e	k	que sea k (copiado con duda)
+154	de	*	V8.8	75?k	e	555	¿555 en vez de 75?k? (otros con «e»: 79, k, 105)
+155	lui	*	V8.9	y?q	l	q	¿q en vez de y?q? (otros con «l»: 111, 561, 85)
+156	donner	*	V8.13	114?112	o	114	que sea 114 y no 112
+157	aux	x	V8.20	x?	x	97	¿97 en vez de x?? (otros con «x»: c, 123, 573)
+158	yeux	*	V8.21	d?	y	d	que sea d (copiado con duda)
+158	yeux	*	V8.22	k?	e	k	que sea k (copiado con duda)
+161	Europe	*	V9.6	z?	u	z	que sea z (copiado con duda)
+161	Europe	*	V9.8	88?	o	88	que sea 88 (copiado con duda)
+163	glorieux	x	V9	—	g	m/81/107/557	¿hay un signo de «g» que no copió nadie? (m/81/107/557)
+163	glorieux	x	V9.13	q?	l	q	que sea q (copiado con duda)
+163	glorieux	x	V9.15	w?	r	w	que sea w (copiado con duda)
+163	glorieux	x	V9.17	79?	e	79	que sea 79 (copiado con duda)
+164	mérite	*	V9.20	86?	m	86	que sea 86 (copiado con duda)
+164	mérite	*	V10.2	i_?	i	i_	que sea i_ (copiado con duda)
+168	fin	x	V10	—	f	l/80/106/556	¿hay un signo de «f» que no copió nadie? (l/80/106/556)
+172	qui	x	V11	—	i	o/83/i_/109/559	¿hay un signo de «i» que no copió nadie? (o/83/i_/109/559)
+173	désole	x	V11.20	88?	o	88	que sea 88 (copiado con duda)
+173	désole	x	V11.21	105		—	¿sobra 105 o es otro signo?
+173	désole	x	V12	—	l	q/85/111/561	¿hay un signo de «l» que no copió nadie? (q/85/111/561)
+173	désole	x	V12	—	e	k/79/105/555	¿hay un signo de «e» que no copió nadie? (k/79/105/555)
+178	jugera	x	V12	—	r	w/91/117/567	¿hay un signo de «r» que no copió nadie? (w/91/117/567)
+183	sagesse	x	V13	—	s	x/92/116/118/568	¿hay un signo de «s» que no copió nadie? (x/92/116/118/568)
+183	sagesse	x	V13.3	104		—	¿sobra 104 o es otro signo?
+184	de	x	V13.9	79?	d	78	¿78 en vez de 79?? (otros con «d»: 104, 554, i)
+186	opportunité	x	V13.13	88?	o	88	que sea 88 (copiado con duda)
+186	opportunité	x	V14.1	94		—	¿sobra 94 o es otro signo?
+186	opportunité	x	V14.2	z?	u	z	que sea z (copiado con duda)
+186	opportunité	x	V14.5	y?	t	y	que sea y (copiado con duda)
+195	infant	*	V16.1	113?	n	113	que sea 113 (copiado con duda)
+205	auguste	*	V19.6	m?	g	m	que sea m (copiado con duda)
