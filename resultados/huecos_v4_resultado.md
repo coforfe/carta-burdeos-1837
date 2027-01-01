@@ -35,5 +35,5 @@ Reglas y signos esperados, escritos antes de mirar: `huecos_v4_antes_de_mirar.md
 ## Lo que sí enseña la foto
 
 - **Varios huecos no son errores de copia, sino de quien cifró:** 104 por 105 en «de» (15.19) y «que» (25.4), 87 por 86 en «nom», 78 por 79 en «en», 89 por 94 en «augustes», 116 en «jonction» y 133 en «non». La foto da el signo que copiamos, y la lectura de esas palabras se mantiene por el sentido y por el descifrado de 1837.
-- Las 56 palabras con sitios ya mirados se vieron de nuevo en gris y con la tinta de la otra cara en color. Ninguna decisión de ayer cambia: lo que entonces no decidía la forma, hoy tampoco.
+- De las 56 palabras con sitios ya mirados, se volvieron a ver, en gris y con la tinta de la otra cara en color, las de los renglones E2, 2, 4, 5 a 8, 10, 11, 15 y 20 de la cara. Ninguna decisión de ayer cambia: lo que entonces no decidía la forma, hoy tampoco. **No se volvieron a mirar** las de los renglones 12 a 14, 16 y 23 de la cara ni las de la vuelta (imagen 63), porque es la misma imagen y ya se miraron una a una en el cotejo.
 - Quien miró conocía la lectura y el signo esperado. Por eso se contó solo lo que la foto daba sin duda, y no se contó nada.
